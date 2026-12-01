@@ -1,0 +1,12 @@
+C:\Users\Richnell\source\repos\MotorG\MotorG\obj\Debug\MotorG.csproj.AssemblyReference.cache
+C:\Users\Richnell\source\repos\MotorG\MotorG\obj\Debug\MotorG.Properties.Resources.resources
+C:\Users\Richnell\source\repos\MotorG\MotorG\obj\Debug\MotorG.csproj.GenerateResource.cache
+C:\Users\Richnell\source\repos\MotorG\MotorG\obj\Debug\MotorG.csproj.CoreCompileInputs.cache
+C:\Users\Richnell\source\repos\MotorG\MotorG\bin\Debug\MotorG.exe.config
+C:\Users\Richnell\source\repos\MotorG\MotorG\bin\Debug\MotorG.exe
+C:\Users\Richnell\source\repos\MotorG\MotorG\bin\Debug\MotorG.pdb
+C:\Users\Richnell\source\repos\MotorG\MotorG\obj\Debug\MotorG.exe
+C:\Users\Richnell\source\repos\MotorG\MotorG\obj\Debug\MotorG.pdb
+C:\Users\Richnell\source\repos\MotorG\MotorG\obj\Debug\MotorG.Form1.resources
+C:\Users\Richnell\source\repos\MotorG\MotorG\obj\Debug\MotorG.Form2.resources
+C:\Users\Richnell\source\repos\MotorG\MotorG\obj\Debug\MotorG.Form3.resources
